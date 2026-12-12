@@ -1,5 +1,7 @@
 # Wilds Beta Transfer
 
+> 本仓库是 [OranImp 开发的 Wilds Beta Transfer](https://github.com/OranImp/Wilds-Beta-Transfer) 的分支，由 [krocci](https://github.com/krocci) 维护。下方下载链接指向原作者发布的便携版。
+
 将 Steam 正式版《怪物猎人：荒野》的猎人装备、装饰品和道具箱内容合并到同一 Steam 账号下的 Ascendance Beta 角色。适用于 Windows x64。
 
 **[下载 v0.5.1 便携版](https://github.com/OranImp/Wilds-Beta-Transfer/releases/download/v0.5.1/Wilds-Beta-Transfer-0.5.1-Win64.zip)** · [版本说明与校验值](https://github.com/OranImp/Wilds-Beta-Transfer/releases/tag/v0.5.1)
@@ -92,6 +94,10 @@
 兼容表为本次 Beta 的静态编号快照，适配 Steam AppID 2246340 和 3065170 的已测试角色结构。其他版本可能不兼容。编号匹配也不能保证游戏开放了相应功能。
 
 ## 许可与致谢
+
+原作者为 [OranImp](https://github.com/OranImp)。[krocci](https://github.com/krocci) 贡献了可选的 `WEAR` 穿戴同步功能，已通过 [上游 PR #1](https://github.com/OranImp/Wilds-Beta-Transfer/pull/1) 合入。各贡献者保留其相应贡献的著作权。
+
+本分支于 2026-12-13 同步至 [上游 v0.5.1 及文档修正](https://github.com/OranImp/Wilds-Beta-Transfer/commit/73b16d38c99165d0897c8528401db7440a8043f5)，仅在本 README 中补充分支来源、署名及许可说明。沿用上游 GNU GPL v3，`save_codec.py` 保留原作者声明的 GPL 第 3 版或任何后续版本授权。
 
 - 本项目采用 **GNU GPL-3.0** 协议开源，完整条款见 [LICENSE](LICENSE)。
 - [kvasszn/ree-save-editor](https://github.com/kvasszn/ree-save-editor)（GNU GPL-3.0）提供 RE Engine DSSS / Mandarin 存档格式、加密算法与结构枚举参考。
